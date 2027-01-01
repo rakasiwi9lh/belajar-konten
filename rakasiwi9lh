@@ -1,6 +1,0 @@
-git init
-git add README.md
-git commit -m "Tambahkan README"
-git branch -M main
-git remote add origin https://github.com/USERNAME/belajar-konten.git
-git push -u origin main
